@@ -1,0 +1,217 @@
+[
+ {
+  "year": 2002,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116384/index.html",
+  "market_page": null,
+  "status": "table not found"
+ },
+ {
+  "year": 2003,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116381/index.html",
+  "market_page": null,
+  "status": "table not found"
+ },
+ {
+  "year": 2004,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116378/index.html",
+  "market_page": null,
+  "status": "table not found"
+ },
+ {
+  "year": 2005,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116375/index.html",
+  "market_page": null,
+  "status": "table not found"
+ },
+ {
+  "year": 2006,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116372/index.html",
+  "market_page": null,
+  "status": "table not found"
+ },
+ {
+  "year": 2007,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116369/index.html",
+  "market_page": null,
+  "status": "table not found"
+ },
+ {
+  "year": 2008,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116366/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116366/116595/index.html",
+  "status": "table not found"
+ },
+ {
+  "year": 2009,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116363/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116363/116569/index.html",
+  "status": "table not found"
+ },
+ {
+  "year": 2010,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116360/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116360/116543/index.html",
+  "status": "table not found"
+ },
+ {
+  "year": 2011,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116357/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116357/116517/index.html",
+  "status": "table not found"
+ },
+ {
+  "year": 2012,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116354/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116354/116490/index.html",
+  "status": "table not found"
+ },
+ {
+  "year": 2013,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116351/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116351/116459/index.html",
+  "status": "table not found"
+ },
+ {
+  "year": 2014,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116348/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/116348/116428/index.html",
+  "status": "ok",
+  "title": "中债国债收益率统计表 Statistics of Chinabond Government Securities Yield",
+  "url": "http://www.pbc.gov.cn/eportal/fileDir/defaultCurSite/resource/cms/2015/07/2014s11a.htm",
+  "file": "pbc_cgb_yield_2014.htm",
+  "bytes": 47018,
+  "sha256": "7bc5a1cde70342481cd649a89a6d1fcc29a065e98cc69a960e65c25d916d69ac"
+ },
+ {
+  "year": 2015,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/2161324/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/2161324/2161348/index.html",
+  "status": "ok",
+  "title": "中债国债收益统计表 Statistics of Chinabond Government Securities Yield htm xml pdf",
+  "url": "http://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111811052420977.htm",
+  "file": "pbc_cgb_yield_2015.htm",
+  "bytes": 46985,
+  "sha256": "d1037b45891a9f7f78f8333ea07bb589a2ab61f31bb0f1aea8fdc8808a5423aa"
+ },
+ {
+  "year": 2016,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/3013637/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/3013637/3013645/index.html",
+  "status": "ok",
+  "title": "中债国债收益统计表 Statistics of Chinabond Government Securities Yield htm xls pdf",
+  "url": "http://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111811430179746.htm",
+  "file": "pbc_cgb_yield_2016.htm",
+  "bytes": 48433,
+  "sha256": "139167052bfb384fccc5a6b8b17721ba8cc60ea95688ba90d8ddab44f34f771d"
+ },
+ {
+  "year": 2017,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/3245697/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/3245697/3245905/index.html",
+  "status": "ok",
+  "title": "中债国债收益统计表 Statistics of Chinabond Government Securities Yield htm xls pdf",
+  "url": "http://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111814324413203.htm",
+  "file": "pbc_cgb_yield_2017.htm",
+  "bytes": 130306,
+  "sha256": "a3cf3a030708585970690013818440bd97cbb81b6e1f4ea86b1ff2e9370f3ea0"
+ },
+ {
+  "year": 2018,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/3471721/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/3471721/3471766/index.html",
+  "status": "ok",
+  "title": "中债国债收益统计表 Statistics of Chinabond Government Securities Yield htm xls pdf",
+  "url": "http://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111815443411434.htm",
+  "file": "pbc_cgb_yield_2018.htm",
+  "bytes": 130476,
+  "sha256": "f155ce3d6c70c821869f6595f5a157334dc26e3102f179bee836b24961118a34"
+ },
+ {
+  "year": 2019,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/3750274/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/3750274/3750288/index.html",
+  "status": "ok",
+  "title": "中债国债收益统计表 Statistics of Chinabond Government Securities Yield htm xls pdf",
+  "url": "http://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111815591947152.htm",
+  "file": "pbc_cgb_yield_2019.htm",
+  "bytes": 49808,
+  "sha256": "9c81751b860c1fd8c6ef75d838b710e6156cb27ae29228b2f5e559e4ac62723e"
+ },
+ {
+  "year": 2020,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/3959050/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/3959050/3959054/index.html",
+  "status": "ok",
+  "title": "中债国债收益统计表 Statistics of Chinabond Government Securities Yield htm xls pdf",
+  "url": "http://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816125286134.htm",
+  "file": "pbc_cgb_yield_2020.htm",
+  "bytes": 47456,
+  "sha256": "9a394c03bdf62b7b7a230f3176b38ed892646b3b413554ea4e3501d7e2134cfa"
+ },
+ {
+  "year": 2021,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/4184109/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/4184109/4184114/index.html",
+  "status": "ok",
+  "title": "中债国债收益统计表 Statistics of Chinabond Government Securities Yield htm xls pdf",
+  "url": "http://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816325255671.htm",
+  "file": "pbc_cgb_yield_2021.htm",
+  "bytes": 47855,
+  "sha256": "879c118f40a855b0c5b787c484768559a4e14288a44453d1500a1da87f6f5507"
+ },
+ {
+  "year": 2022,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/4458449/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/4458449/4458454/index.html",
+  "status": "ok",
+  "title": "中债国债收益统计表 Statistics of Chinabond Government Securities Yield htm xls pdf",
+  "url": "http://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816595965670.htm",
+  "file": "pbc_cgb_yield_2022.htm",
+  "bytes": 46589,
+  "sha256": "9e0dcf7108b81c16ebcadefaefc0349b251d8e41fb107873e5b33ad362777b81"
+ },
+ {
+  "year": 2023,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/4780803/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/4780803/4780808/index.html",
+  "status": "ok",
+  "title": "中债国债收益统计表 Statistics of Chinabond Government Securities Yield htm xls pdf",
+  "url": "http://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110417370975005.htm",
+  "file": "pbc_cgb_yield_2023.htm",
+  "bytes": 43438,
+  "sha256": "92f780dccc8c4cd1db0eb09b1c0b616a2c8f341700ac330d3776436c58cc9b32"
+ },
+ {
+  "year": 2024,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/5225358/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/5225358/5225363/index.html",
+  "status": "ok",
+  "title": "中债国债收益统计表 Statistics of Chinabond Government Securities Yield htm xls pdf",
+  "url": "http://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111817434889106.htm",
+  "file": "pbc_cgb_yield_2024.htm",
+  "bytes": 44111,
+  "sha256": "3257e6a4c587c77ef49b364acd14a4d903c2e5f6cfb18d631ecbc47afa4ae9cb"
+ },
+ {
+  "year": 2025,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/5570903/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/5570903/5570889/index.html",
+  "status": "ok",
+  "title": "中债国债收益统计表 Statistics of Chinabond Government Securities Yield htm xls pdf",
+  "url": "http://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/01/2026013016042660667.htm",
+  "file": "pbc_cgb_yield_2025.htm",
+  "bytes": 44191,
+  "sha256": "ac15ed05cbcf78763a71cee957926b7c6ab07e4c2b8f4b1fd2eeffdd8112b639"
+ },
+ {
+  "year": 2026,
+  "year_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/index.html",
+  "market_page": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/jrsctj/index.html",
+  "status": "ok",
+  "title": "中债国债收益统计表 Statistics of Chinabond Government Securities Yield htm xls pdf",
+  "url": "http://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/11/2026113015593469719.htm",
+  "file": "pbc_cgb_yield_2026.htm",
+  "bytes": 43927,
+  "sha256": "5dcf8131e9220b0260f969366dc79a857284b2c7ed44ecaa8a0dac876c09c3ba"
+ }
+]

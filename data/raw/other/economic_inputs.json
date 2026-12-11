@@ -1,0 +1,12 @@
+{
+  "urban_per_capita_disposable_income_2025": {"value": 56502, "unit": "yuan", "nominal_growth_2025": 0.043,
+    "source": "国家统计局 2026-01-19 发布 2025年居民收入和消费支出情况", "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962321.html"},
+  "urban_per_capita_consumption_2025": {"value": 35869, "unit": "yuan",
+    "source": "同上", "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962321.html"},
+  "avg_wage_urban_nonprivate_2025": {"value": 129441, "unit": "yuan", "nominal_growth_2025": 0.043,
+    "source": "国家统计局 2026-05-15 发布 2025年城镇单位就业人员年平均工资情况", "url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202605/t20260515_1963707.html"},
+  "cgb_10y_yield_end_2025": {"value": 0.0185, "source": "财联社 2026-01-12 债市观察报告", "url": "https://finance.eastmoney.com/a/202601123616068315.html"},
+  "official_e0_2020": {"male": 75.37, "female": 80.88, "both": 77.93, "source": "七普公布值（经转载）", "url": "https://news.qq.com/rain/a/20240920A01DZB00"},
+  "retirement_age_new": {"male": 63, "female_cadre": 58, "female_worker": 55, "old_male": 60, "old_female_cadre": 55, "old_female_worker": 50,
+    "source": "全国人大常委会关于实施渐进式延迟法定退休年龄的决定（2024-09-13），2025-01-01 起 15 年内逐步实施"}
+}

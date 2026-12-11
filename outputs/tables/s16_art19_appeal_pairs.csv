@@ -1,0 +1,17 @@
+cluster,idx_first,idx_appeal,first,appeal,changed
+case_030,32,29,支持,支持,False
+case_042,45,42,支持,支持,False
+case_046,50,47,支持,驳回,True
+case_051,58,53,部分支持,部分支持,False
+case_053,62,55,支持,支持,False
+case_060,68,65,部分支持,部分支持,False
+case_082,93,89,驳回,驳回,False
+case_085,141,92,驳回,驳回,False
+case_086,95,147,支持,支持,False
+case_090,99,101,支持,支持,False
+case_098,112,113,支持,支持,False
+case_100,120,132,驳回,驳回,False
+case_108,128,131,支持,支持,False
+case_111,133,137,驳回,驳回,False
+case_113,136,158,支持,支持,False
+case_126,159,156,支持,支持,False

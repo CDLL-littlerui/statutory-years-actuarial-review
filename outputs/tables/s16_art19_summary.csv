@@ -1,0 +1,15 @@
+,value
+docs_total,175.0
+duplicates,3.0
+docs_unique,172.0
+art19_docs,153.0
+not_art19,19.0
+pending,0.0
+clusters_art19,120.0
+doc_grant,104.0
+doc_deny,47.0
+doc_grant_rate,0.6887
+case_n,120.0
+case_grant,82.0
+case_deny,37.0
+case_grant_rate,0.6891

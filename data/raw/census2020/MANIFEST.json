@@ -1,0 +1,44 @@
+{
+ "A0604": {
+  "title": "6-4 全国分年龄、性别的死亡人口状况",
+  "url": "https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/A0604.xls",
+  "sha256": "1791e31b93501002fbd38c95f73a9c69e2a79ab3fc6c11a7128313d0629a815c",
+  "bytes": 46592
+ },
+ "A0604a": {
+  "title": "6-4a 同上（城市）",
+  "url": "https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/A0604a.xls",
+  "sha256": "2fbd412325b1844e1e70b531185b8b4c3b9242305becb960cc19c152811bcbcc",
+  "bytes": 47104
+ },
+ "A0604b": {
+  "title": "6-4b 同上（镇）",
+  "url": "https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/A0604b.xls",
+  "sha256": "124008c82ee2b714c67607a64be9121508c93c60673212bef01d0be6786b2f9d",
+  "bytes": 46592
+ },
+ "A0604c": {
+  "title": "6-4c 同上（乡村）",
+  "url": "https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/A0604c.xls",
+  "sha256": "ef2962e4fd901bee143ccade62a85554bdaa338c8e793c153f7be8fabd30162c",
+  "bytes": 46592
+ },
+ "A0601": {
+  "title": "6-1 各地区分年龄、性别的死亡人口",
+  "url": "https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/A0601.xls",
+  "sha256": "0a77cd3ebded5ea6bc6a862605ef9e4ba451194671b1109ca88dd12ace647ece",
+  "bytes": 51712
+ },
+ "A0105": {
+  "title": "1-5 各地区分年龄、性别的人口",
+  "url": "https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/A0105.xls",
+  "sha256": "13dcf3bb23b1b8c80c0001b29d3b8e17cd8e2ee565b1aa25d8084f3d9bc76f0a",
+  "bytes": 51712
+ },
+ "B0403": {
+  "title": "长表4-3 全国分年龄、性别、受教育程度的就业人口",
+  "url": "https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/B0403.xls",
+  "sha256": "328b919691320bd8187ba39fadad438fbfb45a7bfc4af9f14b4df7ce6c1429ac",
+  "bytes": 37376
+ }
+}
